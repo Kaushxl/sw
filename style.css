@@ -29,3 +29,4 @@ iframe{width:100%;height:320px;border:0;border-radius:20px}.hide{display:none!im
 a[href^="tel:"]::before{content:"📞";margin-right:.4em}a[href*="wa.me"]::before,a[href*="whatsapp.com"]::before{content:"💬";margin-right:.4em}a[href*="maps.app"]::before{content:"📍";margin-right:.4em}a[href*="instagram.com"]::before{content:"📸";margin-right:.4em}
 a[href*="g.page"]{font-size:0}a[href*="g.page"]::before{content:"⭐ Rate Us on Google";font-size:1.2rem}.b[href]::before{margin-right:0}.brand::before{content:none!important}
 .mbar .b{font-size:.9rem;gap:4px;white-space:nowrap;padding:0 4px}
+.car .b{font-size:1rem;white-space:nowrap}
